@@ -26,7 +26,7 @@ réservée à la préparation et aux évaluations
 | 8 | **Semaine d'évaluation (09.11 - 13.11) : examen intermédiaire** | | | 13.11 · [Ch. 6 Gestion des erreurs](slides/06-gestion-des-erreurs.pdf) (1/1) *(cours à la place du labo)* | |
 | 9 | 16.11 · [Ch. 7 Flux et fichiers](slides/07-flux-et-fichiers.pdf) (1/1) | 17.11 · Lancement [Labo 5](labos/index.qmd) | 18.11 · [Ch. 8 Enum, struct, classes, surcharge d'opérateurs](slides/08-enum-struct-classes-surcharge.pdf) (1/2) | 20.11 · Labo 5 |  |
 | 10 | 23.11 · Ch. 8 (2/2) | 24.11 · Labo 5 | 25.11 · Exercices | 27.11 · Exercices | **Je 26.11, 23h59** rendu Labo 5 |
-| 11 | 30.11 | 01.12 | 02.12 | 04.12 |  |
+| 11 | 30.11 · Exercices | 01.12 · Lancement [Labo 6](labos/index.qmd) | 02.12 · [Ch. 9 Allocation dynamique, pointeurs](slides/09-allocation-dynamique-pointeurs.pdf) (1/2) | 04.12 · Labo 6 | **Di 06.12, 23h59** rendu Labo 6 |
 | 12 | 07.12 | 08.12 | 09.12 | 11.12 |  |
 | 13 | 14.12 | 15.12 | 16.12 | 18.12 |  |
 | - | *Vacances de Noël (21.12 - 08.01)* | | | | |
