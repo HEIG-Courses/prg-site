@@ -5,6 +5,18 @@ title: "Modifications"
 Ce que change chaque version des slides. La version est indiquée dans le lien du
 PDF sur la page [Matériel de cours](../materiel/index.qmd), par exemple « PDF (v1.3) ».
 
+## Chapitre 9 - Allocation dynamique, pointeurs
+
+### v1.1 (07.12)
+
+| Slide | Type | Changement |
+|---:|:---|:---|
+| 24 | Clarification | Table : nom de chaque écriture (pointeur vers une constante, pointeur constant). Sens de « vers une constante ». |
+| 30 | Correction | Les tableaux en paramètre seront étudiés dans le cours PAY. |
+| 31 | Clarification | « l'exécution » mis en évidence. |
+| 50 | Ajout | Rappel : quand le constructeur de copie est appelé, quand `operator=` est appelé. |
+| 51 | Clarification | Ligne `delete[] data;` mise en évidence. |
+
 ## Chapitre 8 - Enum, struct, classes, surcharge d'opérateurs
 
 ### v1.2 (25.11)
