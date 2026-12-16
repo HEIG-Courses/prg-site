@@ -7,6 +7,13 @@ PDF sur la page [Matériel de cours](../materiel/index.qmd), par exemple « PDF 
 
 ## Chapitre 9 - Allocation dynamique, pointeurs
 
+### v1.2 (16.12)
+
+| Slide | Type | Changement |
+|---:|:---|:---|
+| 29 | Ajout | Autre écriture pour le nombre d'éléments : `sizeof tab1 / sizeof tab1[0]`. |
+| 53 | Ajout | Nouvelle slide : une version améliorée de `operator=`. |
+
 ### v1.1 (07.12)
 
 | Slide | Type | Changement |
